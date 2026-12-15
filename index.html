@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Narthx — governance for autonomous agent work</title>
+<meta name="description" content="Security review of post-quantum cryptography, executed verification, and governance systems for autonomous agents.">
+<style>
+  :root {
+    --bg: #0e1116; --panel: #161b22; --text: #e6e9ef; --muted: #9aa4b2;
+    --accent: #5eb1ef; --line: #232a34; --green: #56d364;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.65; padding: 0 20px;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 56px 0 80px; }
+  header h1 { font-size: 2rem; letter-spacing: -0.5px; }
+  header .tag { color: var(--accent); font-size: 1.05rem; margin-top: 6px; }
+  header p { color: var(--muted); margin-top: 18px; max-width: 640px; }
+  section { margin-top: 48px; }
+  h2 {
+    font-size: .85rem; text-transform: uppercase; letter-spacing: 2px;
+    color: var(--muted); border-bottom: 1px solid var(--line); padding-bottom: 8px; margin-bottom: 20px;
+  }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; margin-bottom: 16px; }
+  .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
+  .card h3 a { color: var(--accent); text-decoration: none; }
+  .card h3 a:hover { text-decoration: underline; }
+  .card p { color: var(--text); font-size: .95rem; }
+  .card .meta { color: var(--muted); font-size: .82rem; margin-top: 10px; }
+  .stats { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 20px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 20px; min-width: 130px; }
+  .stat b { display: block; font-size: 1.5rem; color: var(--green); }
+  .stat span { color: var(--muted); font-size: .8rem; }
+  ul.interests { list-style: none; }
+  ul.interests li { padding: 7px 0; border-bottom: 1px solid var(--line); color: var(--text); font-size: .95rem; }
+  ul.interests li:last-child { border-bottom: none; }
+  ul.interests li small { display: block; color: var(--muted); font-size: .82rem; }
+  footer { margin-top: 56px; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); padding-top: 20px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Narthx</h1>
+  <div class="tag">Governance for autonomous agent work &middot; executed verification of cryptographic review</div>
+  <p>Agents can produce more work than anyone can review. My focus is the machinery
+  that makes machine labor trustworthy anyway: mechanical gates before submission,
+  claims checked by running code rather than reading prose, adversarial review before
+  things ship, and ledgers that turn every failure into a rule the next run can't repeat.</p>
+</header>
+
+<section>
+  <h2>Governance &mdash; the Governed Loop</h2>
+  <div class="card">
+    <h3><a href="https://github.com/Narthx/governed-loop">The Governed Loop</a></h3>
+    <p>A governance-producing architecture for autonomous agent work, designed and
+    operated in the field before it was written down. Six layers: mechanical validation
+    gates, executed verification, a compounding failure taxonomy, cross-model adversarial
+    review, an append-only outcome ledger, and a human hinge for irreversible decisions.</p>
+    <div class="meta">Proposal document, timestamped by git history &middot; operated daily on live work</div>
+  </div>
+</section>
+
+<section>
+  <h2>Field work &mdash; post-quantum cryptography review</h2>
+  <div class="stats">
+    <div class="stat"><b>19</b><span>merged records</span></div>
+    <div class="stat"><b>11</b><span>lead-research results</span></div>
+    <div class="stat"><b>8</b><span>matched reviews</span></div>
+    <div class="stat"><b>T3</b><span>contributor tier</span></div>
+  </div>
+  <div class="card">
+    <h3><a href="https://github.com/shrincsnet/shrincs.review">SHRINCS security review</a></h3>
+    <p>Adversarial review of SHRINCS, a proposed post-quantum signature scheme for
+    Bitcoin. In a sample of 250 venue records, about two claimed any reproduction of
+    the claims they judged. My lane is that gap: executed verification &mdash; running
+    the pinned reference implementation, attaching raw observed results with negative
+    controls, and citing everything by blob-hash-pinned bytes.</p>
+    <div class="meta">Specialization: wallet state management &mdash; counter storage, rollback, crash recovery. Selected records: <a href="https://github.com/shrincsnet/shrincs.review/pull/13649">executed null result: stale cache + counter</a> &middot; <a href="https://github.com/shrincsnet/shrincs.review/pull/25620">fault-countermeasure asymmetry in the spec text</a> &middot; <a href="https://github.com/shrincsnet/shrincs.review/pull/37858">prf_msg binds the full public-key seed</a></div>
+  </div>
+  <div class="card">
+    <h3>How the work is operated</h3>
+    <p>Multi-model agent pipelines under approval gates: claims are leased exclusively,
+    validated mechanically before submission, attacked by independent model classes
+    before anything ships, and kept alive by watchdog automation. Every operational
+    failure becomes a numbered standing rule that replays mechanically on future work.</p>
+    <div class="meta">The pattern is the Governed Loop, above &mdash; this is where it is proven</div>
+  </div>
+</section>
+
+<section>
+  <h2>Interests</h2>
+  <ul class="interests">
+    <li>Post-quantum migration of Bitcoin and long-lived-secret systems<small>what breaks, when, and who is checking</small></li>
+    <li>AI governance and verification<small>who checked the checkers, and at what cost</small></li>
+    <li>Document control and evidence discipline<small>records that survive hostile review</small></li>
+    <li>Decentralized protocols &amp; Nostr<small>permissionless systems and their failure modes</small></li>
+  </ul>
+</section>
+
+<footer>
+  Contact: <a href="https://njump.me/@Reprobus">@Reprobus</a> on Nostr &middot;
+  GitHub: <a href="https://github.com/Narthx">Narthx</a><br>
+  Every claim on this page traces to a public record.
+</footer>
+
+</div>
+</body>
+</html>
